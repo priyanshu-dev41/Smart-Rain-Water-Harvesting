@@ -31,6 +31,9 @@ Readings shared during testing:
 The sketch starts with `WET_THRESHOLD = 906`:
 - `A0 >= 906` → Rain detected
 - `A0 < 906` → No rain
+- ## live website
+- [ click here to visit my project ]
+- (file:///C:/Users/hp/Downloads/new%20project%20folder/smart-rainwater-harvesting/index.html)
 
 These are prototype-specific readings, not universal sensor values. Check your own dry and wet readings and adjust the threshold if needed. If the ranges overlap, collect more readings and calibrate between their stable averages.
 
