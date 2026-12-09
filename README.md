@@ -1,4 +1,9 @@
 # Smart Rainwater Harvesting
+## 🌧️ Live Website
+
+Visit our Smart Rainwater Harvesting website:
+
+https://priyanshu-dev41.github.io/Smart-Rain-Water-Harvesting/
 
 Arduino UNO + rain sensor prototype with a browser dashboard. The Arduino reads the sensor's analog output and sends it to the website over USB serial.
 
